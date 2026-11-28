@@ -17,3 +17,10 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# User uploads (runtime data, never commit)
+/public/upload/*
+!/public/upload/.gitkeep
+/public/users/*
+!/public/users/.gitkeep
+!/public/users/fake.jpeg
